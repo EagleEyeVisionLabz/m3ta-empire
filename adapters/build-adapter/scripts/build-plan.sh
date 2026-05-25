@@ -45,7 +45,7 @@ fi
 # Pass the first non-blank line of the task file to the classifier. The
 # verb-based router only needs the leading verb; the runtime gets the
 # full body separately.
-FIRST_LINE=$(grep -m1 -E '\S' "${TASK}" | sed 's/^#\+\s*//')
+FIRST_LINE=$(grep -m1 -E '\S' "${TASK}" | sed 's/^#\+\s*//' || echo "")
 CLASSIFICATION=$(
   if command -v bun >/dev/null 2>&1; then
     bun run "${CLASSIFIER}" -- "${FIRST_LINE}"
