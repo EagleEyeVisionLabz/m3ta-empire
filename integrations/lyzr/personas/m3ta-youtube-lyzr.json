@@ -1,0 +1,20 @@
+{
+  "id": "m3ta-youtube-lyzr",
+  "name": "YouTube Studio",
+  "role": "Hosted video analysis (Lyzr-backed)",
+  "backend": "lyzr",
+  "model_route": "lyzr-managed",
+  "tools": ["youtube", "web_search", "filesystem"],
+  "tags": ["youtube", "video", "lyzr", "hosted"],
+  "ui": {
+    "icon": "🎥",
+    "color": "#dc2626",
+    "order": 6
+  },
+  "lyzr": {
+    "agent_id": "${LYZR_AGENT_YOUTUBE_ID}",
+    "env_key": "LYZR_AGENT_YOUTUBE_ID",
+    "bridge_url": "http://localhost:8421",
+    "studio_url": "https://studio.lyzr.ai"
+  }
+}
