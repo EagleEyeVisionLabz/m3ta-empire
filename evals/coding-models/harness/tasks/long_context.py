@@ -13,7 +13,8 @@ from harness.tasks.base import Task, TaskResult
 
 
 class LongContextTask(Task):
-    """Plant unique "needle" strings at specific positions in a corpus, ask the model to recall them.
+    """Plant unique "needle" strings at specific positions in a corpus, ask the model to recall
+    them.
 
     Fixture shape:
       fixtures/long_context/

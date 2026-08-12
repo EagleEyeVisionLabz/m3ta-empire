@@ -28,7 +28,8 @@ jobs:
 
       - name: Validate personas
         env:
-          # Stub the Lyzr pointer so backend="lyzr" personas pass validation
+          # Stub the Lyzr pointers so backend="lyzr" personas pass validation
           # in CI. Replace per-env in production .env.
           LYZR_AGENT_COACH_ID: ci-stub-agt-id
+          LYZR_AGENT_YOUTUBE_ID: ci-stub-agt-id
         run: python3 scripts/validate-personas.py

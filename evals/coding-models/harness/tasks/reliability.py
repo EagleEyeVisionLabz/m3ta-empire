@@ -10,7 +10,6 @@ from typing import Any
 from harness.backends.base import CodingBackend
 from harness.tasks.base import Task, TaskResult
 
-
 # Heuristic markers for known failure modes Goldie's Supernova review surfaced.
 HALLUCINATED_API_PATTERNS = [
     re.compile(r"import\s+\{\s*[A-Za-z]+\s*\}\s+from\s+['\"]@imaginary/", re.IGNORECASE),
@@ -115,5 +114,8 @@ class ReliabilityTask(Task):
                 "infinite_loaders": infinite_loaders,
                 "per_run": results,
             },
-            details=f"{successes}/{n} clean runs (rate={rate:.2f}, threshold={self.min_success_rate})",
+            details=(
+                f"{successes}/{n} clean runs "
+                f"(rate={rate:.2f}, threshold={self.min_success_rate})"
+            ),
         )

@@ -77,7 +77,8 @@ class RefactorTask(Task):
             "You are refactoring a small TypeScript project.\n\n"
             f"BRIEF:\n{brief}\n\n"
             "Return ONLY a JSON object mapping relative paths to new file contents.\n"
-            "Do not wrap the JSON in markdown. Schema: {\"files\": {\"<relpath>\": \"<contents>\"}}\n\n"
+            "Do not wrap the JSON in markdown.\n"
+            "Schema: {\"files\": {\"<relpath>\": \"<contents>\"}}\n\n"
             f"PROJECT FILES:\n{project_text}\n"
         )
 

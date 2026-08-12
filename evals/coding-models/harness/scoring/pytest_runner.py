@@ -9,7 +9,6 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
-
 _VITEST_SUMMARY = re.compile(r"Tests\s+(\d+)\s+passed.*?\((\d+)\)", re.IGNORECASE | re.DOTALL)
 _JEST_SUMMARY = re.compile(r"Tests:\s+(\d+)\s+passed,\s+(\d+)\s+total", re.IGNORECASE)
 
